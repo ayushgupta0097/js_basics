@@ -24,12 +24,9 @@ console.log(c);
 constc = 21;
 console.log(c);
 
-
 //* function expression
-
 hoist()
 var hoist = ()=>{
     console.log('hoist');
 }
-
 //! same erro in const let TDZ--  TEMORAL DEAD ZONE;
