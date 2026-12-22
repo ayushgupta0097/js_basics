@@ -185,7 +185,8 @@ const outer = ()=>{
 };
 
 const inner_func = outer();
-inner_func()
+inner_func();
+
 
 
 
