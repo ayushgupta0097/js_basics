@@ -3,8 +3,6 @@ const Counter = ()=>{
     let counter = 0;
  const increment =()=>{
       return ++counter;
-     
-     
     };
     const decrement = () => {
       return counter--;
