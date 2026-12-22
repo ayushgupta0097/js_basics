@@ -186,9 +186,5 @@ const outer = ()=>{
 
 const inner_func = outer();
 inner_func();
-
-
-
-
 //todo: IIFE
 //todo: generator function
