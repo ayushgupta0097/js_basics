@@ -1,2 +1,3 @@
 //! scope
 
+console.log("scope");
