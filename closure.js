@@ -1,5 +1,4 @@
 //! closure
-
 const Counter = ()=>{
     let counter = 0;
  const increment =()=>{
@@ -41,7 +40,6 @@ const Counter = ()=>{
 
     const add10 = add(10);
     const add20 = add(20);
-
     console.log(add10(10));
     console.log(add10(4));
     console.log(add20(23));
