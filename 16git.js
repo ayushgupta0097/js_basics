@@ -1,3 +1,3 @@
 //*git 
 //? git pull origin <branch_name> => [fetch + merge]
-//? git fetch 
+//? git fetch <branch_name>
